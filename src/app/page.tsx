@@ -1,7 +1,6 @@
 import AboutCard from "@/components/AboutCard";
 import CertificationsCard from "@/components/CertificationsCard";
 import ExperienceCard from "@/components/ExperienceCard";
-import FooterCard from "@/components/FooterCard";
 import GalleryCard from "@/components/GalleryCard";
 import GitHubCard from "@/components/GitHubCard";
 import ProfileHeader from "@/components/ProfileHeader";
@@ -45,10 +44,6 @@ export default function Home() {
 
         <Reveal>
           <ProjectsCard />
-        </Reveal>
-
-        <Reveal>
-          <FooterCard />
         </Reveal>
 
         {gallery.length > 0 && (

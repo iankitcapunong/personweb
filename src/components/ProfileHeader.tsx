@@ -29,6 +29,14 @@ export default function ProfileHeader() {
           {site.location}
         </p>
 
+        <a
+          href={`mailto:${site.email}`}
+          className="mt-1.5 flex w-fit items-center gap-1.5 text-[13px] text-fg/55 transition-colors hover:text-fg"
+        >
+          <Icon name="mail" className="h-3.5 w-3.5" />
+          {site.email}
+        </a>
+
         {site.resumeUrl && (
           <div className="mt-6 flex flex-wrap gap-3">
             <a

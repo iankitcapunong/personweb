@@ -105,8 +105,13 @@ export async function getContributions(user: string): Promise<Contributions | nu
   }
 }
 
-/** Most recently pushed public repositories, forks and archives left out. */
-export async function getRecentRepos(user: string, limit = 6): Promise<Repo[]> {
+/** Most recently pushed public repositories, leaving out forks, archives and `hidden`. */
+export async function getRecentRepos(
+  user: string,
+  hidden: string[] = [],
+  limit = 6,
+): Promise<Repo[]> {
+  const skip = new Set(hidden.map((name) => name.toLowerCase()));
   try {
     const token = process.env.GITHUB_TOKEN;
     const res = await fetch(
@@ -130,7 +135,7 @@ export async function getRecentRepos(user: string, limit = 6): Promise<Repo[]> {
       archived: boolean;
     }[] = await res.json();
     return data
-      .filter((r) => !r.fork && !r.archived)
+      .filter((r) => !r.fork && !r.archived && !skip.has(r.name.toLowerCase()))
       .slice(0, limit)
       .map((r) => ({
         name: r.name,

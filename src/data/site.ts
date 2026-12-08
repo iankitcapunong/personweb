@@ -5,20 +5,21 @@ export const site = {
   verified: false,
   photo: "/Iankit.jpg",
   location: "Hinatuan, Surigao del Sur, Philippines",
-  role: "Web Developer & UI/UX Designer",
+  role: "Developer & AI Automation Builder",
   /** Drop a resume.pdf into /public and set this to "/resume.pdf" to show the button. */
   resumeUrl: "",
   email: "yayan.cap12@gmail.com",
   /** GitHub username for the live Activity card (contribution graph + recent repos). */
   github: "iankitcapunong",
+  /** Repos left out of the "Recently pushed" list on the GitHub card. */
+  githubHiddenRepos: ["reporting101"],
   about: [
-    "I build funnels, booking systems and websites for coaches and small businesses, from the first Figma mockup to the live site. I started out in GoHighLevel and now build custom sites and tools in Next.js and Vue, with n8n handling the automation behind them. Recent work includes a webinar funnel for a fitness coaching brand and an AI tool that turns a client interview into ready-to-use marketing copy. I'm based in the Philippines and open to freelance work.",
-  ],
-  socials: [
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/ian-kit-capunong-80399a351/" },
-    { label: "GitHub", url: "https://github.com/iankitcapunong" },
-    { label: "Instagram", url: "https://www.instagram.com/yanzkieedoo" },
-    { label: "Facebook", url: "https://www.facebook.com/yayanngwapoo/" },
+    "Hi, I'm a Developer and AI Automation Builder passionate about creating digital solutions that make businesses more efficient.",
+    "I specialize in building web applications, automating workflows, and connecting different platforms to create seamless digital experiences. My experience includes working with JavaScript, Python, Vue.js, Supabase, GoHighLevel, and n8n to develop applications, CRM systems, and AI-powered automation solutions.",
+    "I'm also a daily user of AI-assisted development tools like Claude Code. I use AI to accelerate development, explore solutions, debug problems, and build features faster while maintaining an understanding of the underlying code and implementation.",
+    "Beyond writing code, I enjoy figuring out how systems work together, identifying repetitive processes that can be automated, and turning ideas into functional products. I believe technology should do more than just work; it should solve real problems and create measurable value.",
+    "I'm continuously learning, experimenting with new technologies, and building projects that combine software development, AI, and automation.",
+    "My goal is simple: Build useful technology, automate the repetitive, and create solutions that make a difference.",
   ],
 };
 
@@ -27,12 +28,12 @@ export const experience = [
   {
     title: "GoHighLevel Developer",
     org: "Built client funnels and sites inside GoHighLevel, wiring lead capture forms into the CRM and setting up calendar bookings and chat widgets so leads could book without back-and-forth.",
-    year: "2023 — 2024",
+    year: "2024 — 2025",
   },
   {
-    title: "Freelance Web Developer",
-    org: "Designed and shipped a webinar funnel and scholarship application for Better Body Academy, a site for healthcare consultancy The Joxel Group, and four design variants for a chauffeur service. Also built OnboardLayer, an AI client-onboarding tool that generates email copy, ad copy and landing pages, and PostLayer, a done-for-you social media system where an AI agent briefs the team and clients approve every post.",
-    year: "2024 — Present",
+    title: "Developer & AI Automation Builder",
+    org: "Building web applications, CRM systems and AI-powered automations with JavaScript, Python, Vue.js, Supabase, GoHighLevel and n8n, connecting platforms and automating repetitive processes so businesses run more efficiently.",
+    year: "2025 — Present",
   },
 ];
 

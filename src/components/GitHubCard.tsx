@@ -61,7 +61,7 @@ function Stat({ value, label }: { value: string; label: string }) {
 export default async function GitHubCard() {
   const [contributions, repos] = await Promise.all([
     getContributions(site.github),
-    getRecentRepos(site.github),
+    getRecentRepos(site.github, site.githubHiddenRepos),
   ]);
   if (!contributions) return null;
 
