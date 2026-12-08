@@ -5,7 +5,8 @@ type Name =
   | "github" | "linkedin" | "instagram" | "facebook"
   | "html" | "css" | "javascript" | "bootstrap" | "devices"
   | "vue" | "vuetify" | "nextjs" | "react" | "database" | "nodejs"
-  | "vscode" | "figma" | "growth" | "vercel" | "n8n" | "hostinger";
+  | "vscode" | "figma" | "growth" | "vercel" | "n8n" | "hostinger"
+  | "python" | "supabase" | "claude" | "codex" | "chatgpt" | "cursor" | "lovable";
 
 const STROKE: Partial<Record<Name, React.ReactNode>> = {
   html: <><path d="M4 3h16l-1.5 16L12 21l-6.5-2z" /><path d="M15.5 7h-7l.5 5h6l-.5 4-2.5 1-2.5-1-.2-2" /></>,
@@ -19,6 +20,10 @@ const STROKE: Partial<Record<Name, React.ReactNode>> = {
   nodejs: <><path d="m12 2 9 5v10l-9 5-9-5V7z" /><path d="M8 16V8l8 8V8" /></>,
   figma: <><path d="M12 9H8.5a3.5 3.5 0 0 1 0-7h7a3.5 3.5 0 0 1 0 7H12v10.5a3.5 3.5 0 1 1-3.5-3.5H12M12 2v7H8.5a3.5 3.5 0 0 0 0 7" /><circle cx="15.5" cy="12.5" r="3.5" /></>,
   n8n: <><circle cx="4" cy="12" r="2" /><circle cx="12" cy="12" r="2" /><circle cx="20" cy="6" r="2" /><circle cx="20" cy="18" r="2" /><path d="M6 12h4m4 0c2 0 2-6 4-6m-4 6c2 0 2 6 4 6" /></>,
+  python: <><path d="M12 3c-4 0-4 1.5-4 3v2h4.5M8 8H5.5C3.8 8 3 9.5 3 12s.8 4 2.5 4H8v-2.5c0-1.4 1.1-2.5 2.5-2.5h3c1.4 0 2.5-1.1 2.5-2.5V6c0-1.5 0-3-4-3" /><path d="M12 21c4 0 4-1.5 4-3v-2h-4.5M16 16h2.5c1.7 0 2.5-1.5 2.5-4s-.8-4-2.5-4H16" /><circle cx="10.5" cy="5.5" r=".6" fill="currentColor" /><circle cx="13.5" cy="18.5" r=".6" fill="currentColor" /></>,
+  claude: <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4M8.5 3.6l7 16.8M15.5 3.6l-7 16.8M3.6 8.5l16.8 7M3.6 15.5l16.8-7" />,
+  codex: <><rect x="2.5" y="4" width="19" height="16" rx="3" /><path d="m7 10 3 2.5L7 15m5 0h5" /></>,
+  chatgpt: <><path d="m12 2.5 8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z" /><path d="m12 7.5 3.9 2.25v4.5L12 16.5l-3.9-2.25v-4.5z" /><path d="M12 2.5v5m8.2-.25-4.3 2.5m4.3 7-4.3-2.5M12 21.5v-5m-8.2-.25 4.3-2.5m-4.3-7 4.3 2.5" /></>,
   growth: <><path d="M5 20V10m-3 3 3-3 3 3M12 20V6m-3 3 3-3 3 3M19 20V2m-3 3 3-3 3 3" /></>,
   user: <><circle cx="12" cy="8" r="4" /><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" /></>,
   briefcase: <><rect x="2" y="7" width="20" height="13" rx="2" /><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" /></>,
@@ -44,6 +49,9 @@ const FILL: Partial<Record<Name, React.ReactNode>> = {
   vscode: <path d="m17 1 6 3v16l-6 3-11-9-4 3-2-1V8l2-1 4 3zm0 5L9 12l8 6zM2 10v4l2-2z" fillRule="evenodd" />,
   vercel: <path d="M12 3 24 23H0z" />,
   hostinger: <path d="M4 1l5 2.6V10h6.2l2.9 1.6H4zm11 5.4V1l5 2.6V14zM4 11.6h.1V23l5-2.6V14h6v6.4l5 2.6V12.8z" />,
+  supabase: <path d="M13.2 2.2c.5-.6 1.4-.2 1.4.5V10h6c.8 0 1.2 1 .7 1.6l-10.5 10.2c-.5.6-1.4.2-1.4-.5V14h-6c-.8 0-1.2-1-.7-1.6z" />,
+  cursor: <path d="M4.5 2.8c-.3-.9.6-1.7 1.5-1.4l14 5.6c.9.4.9 1.7 0 2l-5.6 2.1c-.6.2-1 .6-1.2 1.2L11 18c-.3.9-1.6.9-2 0z" />,
+  lovable: <path d="M12 21s-8.5-5.2-8.5-11.2A4.8 4.8 0 0 1 12 6.9a4.8 4.8 0 0 1 8.5 2.9C20.5 15.8 12 21 12 21z" />,
   verified: <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4z" />,
   github: <path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 3.9-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z" />,
   linkedin: <path d="M4.98 3.5A2.5 2.5 0 0 0 2.5 6 2.5 2.5 0 0 0 5 8.5 2.5 2.5 0 0 0 7.5 6 2.5 2.5 0 0 0 4.98 3.5zM3 9h4v12H3zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 5.9V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21h-4z" />,

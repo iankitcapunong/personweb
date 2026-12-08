@@ -47,9 +47,13 @@ export const techStack = [
     group: "Frameworks & Libraries",
     items: ["React", "Next.js", "Vue", "Vuetify", "Bootstrap"],
   },
-  { group: "Backend (Basic Knowledge)", items: ["Node.js", "PostgreSQL"] },
+  {
+    group: "Backend (Basic Knowledge)",
+    items: ["Node.js", "Python", "PostgreSQL", "Supabase"],
+  },
   { group: "Tools & Workflow", items: ["Git & GitHub", "VS Code", "Figma"] },
   { group: "Automation", items: ["n8n", "GoHighLevel"] },
+  { group: "AI Tools", items: ["Claude Code", "Codex", "ChatGPT", "Cursor", "Lovable"] },
   { group: "Deployment", items: ["Vercel", "Hostinger"] },
 ];
 

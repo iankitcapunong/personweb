@@ -23,6 +23,13 @@ const techIcons: Record<string, {
   Vercel: { name: "vercel", color: "text-fg" },
   Hostinger: { name: "hostinger", color: "text-violet-600 dark:text-violet-400" },
   n8n: { name: "n8n", color: "text-pink-600 dark:text-pink-400" },
+  Python: { name: "python", color: "text-blue-600 dark:text-yellow-300" },
+  Supabase: { name: "supabase", color: "text-emerald-600 dark:text-emerald-400" },
+  "Claude Code": { name: "claude", color: "text-orange-600 dark:text-orange-400" },
+  Codex: { name: "codex", color: "text-fg" },
+  ChatGPT: { name: "chatgpt", color: "text-teal-600 dark:text-teal-400" },
+  Cursor: { name: "cursor", color: "text-fg" },
+  Lovable: { name: "lovable", color: "text-rose-600 dark:text-rose-400" },
 };
 
 export default function TechStackCard() {

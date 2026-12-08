@@ -22,11 +22,15 @@ export default function Home() {
       </Reveal>
 
       <div className="mt-10 space-y-4 sm:mt-12">
-        <div className="grid gap-4 lg:grid-cols-2">
+        {/* Equal heights while About is collapsed; once it's open, Experience keeps its own height. */}
+        <div className="group/about grid gap-4 lg:grid-cols-2">
           <Reveal className="h-full [&>section]:h-full">
             <AboutCard />
           </Reveal>
-          <Reveal delay={80} className="h-full [&>section]:h-full">
+          <Reveal
+            delay={80}
+            className="h-full [&>section]:h-full lg:group-has-[[data-about-expanded]]/about:h-auto lg:group-has-[[data-about-expanded]]/about:self-start lg:group-has-[[data-about-expanded]]/about:[&>section]:h-auto"
+          >
             <ExperienceCard />
           </Reveal>
         </div>
