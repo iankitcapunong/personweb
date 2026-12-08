@@ -3,6 +3,7 @@ import CertificationsCard from "@/components/CertificationsCard";
 import ExperienceCard from "@/components/ExperienceCard";
 import FooterCard from "@/components/FooterCard";
 import GalleryCard from "@/components/GalleryCard";
+import GitHubCard from "@/components/GitHubCard";
 import ProfileHeader from "@/components/ProfileHeader";
 import ProjectsCard from "@/components/ProjectsCard";
 import Reveal from "@/components/Reveal";
@@ -39,6 +40,8 @@ export default function Home() {
             <CertificationsCard />
           </Reveal>
         </div>
+
+        <GitHubCard />
 
         <Reveal>
           <ProjectsCard />

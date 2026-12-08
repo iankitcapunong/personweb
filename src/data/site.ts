@@ -9,6 +9,8 @@ export const site = {
   /** Drop a resume.pdf into /public and set this to "/resume.pdf" to show the button. */
   resumeUrl: "",
   email: "yayan.cap12@gmail.com",
+  /** GitHub username for the live Activity card (contribution graph + recent repos). */
+  github: "iankitcapunong",
   about: [
     "I build funnels, booking systems and websites for coaches and small businesses, from the first Figma mockup to the live site. I started out in GoHighLevel and now build custom sites and tools in Next.js and Vue, with n8n handling the automation behind them. Recent work includes a webinar funnel for a fitness coaching brand and an AI tool that turns a client interview into ready-to-use marketing copy. I'm based in the Philippines and open to freelance work.",
   ],
@@ -29,7 +31,7 @@ export const experience = [
   },
   {
     title: "Freelance Web Developer",
-    org: "Designed and shipped a webinar funnel and scholarship application for Better Body Academy, a site for healthcare consultancy The Joxel Group, and four design variants for a chauffeur service. Also built OnboardLayer, an AI client-onboarding tool that generates email copy, ad copy and landing pages.",
+    org: "Designed and shipped a webinar funnel and scholarship application for Better Body Academy, a site for healthcare consultancy The Joxel Group, and four design variants for a chauffeur service. Also built OnboardLayer, an AI client-onboarding tool that generates email copy, ad copy and landing pages, and PostLayer, a done-for-you social media system where an AI agent briefs the team and clients approve every post.",
     year: "2024 — Present",
   },
 ];

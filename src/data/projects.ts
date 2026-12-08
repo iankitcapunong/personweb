@@ -42,6 +42,17 @@ export type Project = {
  */
 export const projects: Project[] = [
   {
+    title: "PostLayer",
+    label: "Social Media System",
+    description:
+      "Done-for-you social media system: an AI agent interviews the business once, the team drafts posts in their voice, and nothing is published until the client approves it.",
+    url: "https://social-os-6cev.vercel.app/",
+    image: "/projects/postlayer.jpg",
+    icon: "/projects/icons/postlayer.ico",
+    category: "AI Tools & Products",
+    year: "2026",
+  },
+  {
     title: "OnboardLayer",
     label: "Onboarding System",
     description:
